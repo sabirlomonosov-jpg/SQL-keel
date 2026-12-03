@@ -308,5 +308,6 @@ SELECT * FROM tblTellimus;
 -- Osa 3 / Ülesanne 5
 EXEC spLisaToodeTellimusse @Kogus = 20;
 
+
 SELECT * FROM tblLadu;
 SELECT * FROM tblTellimus;
